@@ -213,7 +213,7 @@ These experiment branches were removed on 13 October 2026. You can restore one w
 
 ## ☕ Support
 
-If NetUsb360 got your Xbox 360 online over a USB adapter, you can [buy me a coffee](https://buymeacoffee.com/BMC_USERNAME). Thank you!
+If NetUsb360 got your Xbox 360 online over a USB adapter, you can [buy me a coffee](https://buymeacoffee.com/marcusisdahl). Thank you!
 
 ## 📄 License
 
