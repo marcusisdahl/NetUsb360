@@ -50,7 +50,8 @@ The plugin file is `NetUsb360.xex`. Coming from CUsbEnet? Put `NetUsb360.xex` in
 - [Build from source](#build-from-source)
 - [Build switches](#build-switches)
 - [Branches and history](#branches-and-history)
-- [License and credits](#license-and-credits)
+- [Support](#-support)
+- [License](#-license)
 
 ## Quick start
 
@@ -210,10 +211,12 @@ These experiment branches were removed on 13 October 2026. You can restore one w
 | `experiment/usb2-tx-scheduler` | `cc34dcdb9a455f92f501e1cab861b4f135586f65` | Froze the console on Xbox → PC transfers. Replaced by the 1.1 send path. |
 | `experiment/conservative-build-performance` | `63ffb57f22395f071a2f4b0544c1ef4c34e3a0ed` | Build settings only. Never tested on a console. |
 
-## License and credits
+## ☕ Support
 
-NetUsb360 is licensed under the GNU General Public License, version 2 only (**GPL-2.0-only**), the same as CUsbEnet. See [LICENSE](LICENSE).
+If NetUsb360 got your Xbox 360 online over a USB adapter, you can [buy me a coffee](https://buymeacoffee.com/marcusisdahl). Thank you!
 
-NetUsb360 is a fork of [proferabg/CUsbEnet](https://github.com/proferabg/CUsbEnet) by proferabg: a port of the USB Ethernet driver Microsoft shipped in early Xbox 360 development recoveries, with added chipset support. The driver's source files keep the CUsbEnet name. The `xkelib` submodule comes from proferabg's fork of xkelib. Hardware setup was developed with reference to the GPL-2.0 Linux USB Ethernet drivers, including `r8152`. Keep GPL notices, SPDX identifiers and attribution when you modify or redistribute the source.
+## 📄 License
 
-This project is not affiliated with or endorsed by Microsoft, TP-Link, ASIX Electronics or Realtek Semiconductor.
+GNU General Public License, version 2 only (**GPL-2.0-only**), the same as CUsbEnet; see [LICENSE](LICENSE). NetUsb360 is a fork of [proferabg/CUsbEnet](https://github.com/proferabg/CUsbEnet) by proferabg: a port of the USB Ethernet driver Microsoft shipped in early Xbox 360 development recoveries, with added chipset support. The driver's source files keep the CUsbEnet name. The `xkelib` submodule comes from proferabg's fork of xkelib. Hardware setup was developed with reference to the GPL-2.0 Linux USB Ethernet drivers, including `r8152`. Keep GPL notices, SPDX identifiers and attribution when you modify or redistribute the source. No Xbox 360 SDK files are included.
+
+Not affiliated with or endorsed by Microsoft, TP-Link, ASIX Electronics or Realtek Semiconductor. Xbox and Xbox 360 are trademarks of Microsoft. This plugin loads a network driver into your console's kernel and takes over its network traffic; use it at your own risk.
